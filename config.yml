@@ -1,0 +1,8 @@
+random_seed: 42
+n_customers: 3000
+output_dirs:
+  data: data
+  artifacts: artifacts
+  outputs: outputs
+intent_labels: [purchase, redeem, info, complaint, greeting]
+aum_groups: [1k, 5w, 20w]
