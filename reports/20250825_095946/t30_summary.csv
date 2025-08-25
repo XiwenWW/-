@@ -1,0 +1,4 @@
+segment,num_customers,aum_total,aum_avg,engaged_customers,engagement_rate
+1k,300,303346,1011.1533333333333,300,1.0
+20w,100,19654031,196540.31,100,1.0
+5w,200,10038028,50190.14,200,1.0
