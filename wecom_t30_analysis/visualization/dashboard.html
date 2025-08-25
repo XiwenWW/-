@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeCom T+30 Customer Analysis Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .header { text-align: center; background: #2c3e50; color: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .card h3 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-bottom: 15px; }
+        .metric { display: flex; justify-content: space-between; margin: 10px 0; padding: 8px 0; border-bottom: 1px solid #eee; }
+        .metric:last-child { border-bottom: none; }
+        .metric-label { font-weight: 500; }
+        .metric-value { font-weight: bold; }
+        .positive { color: #27ae60; }
+        .negative { color: #e74c3c; }
+        .warning { color: #f39c12; }
+        .progress-bar { width: 100%; height: 6px; background: #eee; border-radius: 3px; margin: 5px 0; }
+        .progress-fill { height: 100%; background: #3498db; border-radius: 3px; transition: width 0.5s ease; }
+        .insight-item { background: #f8f9fa; padding: 10px; margin: 8px 0; border-left: 3px solid #3498db; border-radius: 0 5px 5px 0; }
+        .section { margin: 30px 0; }
+        .section h2 { color: #2c3e50; margin-bottom: 20px; }
+        .bar-chart { display: flex; align-items: end; gap: 10px; height: 150px; margin: 20px 0; }
+        .bar { background: #3498db; color: white; padding: 5px; text-align: center; border-radius: 3px 3px 0 0; min-width: 60px; }
+        .chart-label { text-align: center; margin-top: 5px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 WeCom T+30 Customer Analysis Dashboard</h1>
+            <p>Comprehensive Customer Intelligence & Prediction System</p>
+            <p style="margin-top: 10px; opacity: 0.8;">Generated: 2025-08-25 09:21:35</p>
+        </div>
+
+        <!-- Overall Metrics -->
+        <div class="section">
+            <h2>📊 Overall Performance</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Key Metrics</h3>
+                    <div class="metric">
+                        <span class="metric-label">Total Customers</span>
+                        <span class="metric-value">1,500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Total AUM</span>
+                        <span class="metric-value">¥1,392,976,063.35</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Risk Customers</span>
+                        <span class="metric-value warning">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Potential Customers</span>
+                        <span class="metric-value positive">500</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AUM Segments Analysis -->
+        <div class="section">
+            <h2>💰 AUM Segment Analysis</h2>
+            <div class="grid">
+        
+                <div class="card">
+                    <h3>1K Group</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Average AUM</span>
+                        <span class="metric-value">¥5,553.90</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Total AUM</span>
+                        <span class="metric-value">¥2,776,949.97</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Rate</span>
+                        <span class="metric-value positive">23.5%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 23.5%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Churn Risk</span>
+                        <span class="metric-value warning">30.3%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 30.3%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Satisfaction</span>
+                        <span class="metric-value">3.98/5.0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Sentiment</span>
+                        <span class="metric-value">-0.026</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>5W Group</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Average AUM</span>
+                        <span class="metric-value">¥270,634.69</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Total AUM</span>
+                        <span class="metric-value">¥135,317,346.61</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Rate</span>
+                        <span class="metric-value positive">56.7%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 56.7%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Churn Risk</span>
+                        <span class="metric-value warning">20.2%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 20.2%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Satisfaction</span>
+                        <span class="metric-value">3.99/5.0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Sentiment</span>
+                        <span class="metric-value">0.052</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>20W Group</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Average AUM</span>
+                        <span class="metric-value">¥2,509,763.53</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Total AUM</span>
+                        <span class="metric-value">¥1,254,881,766.77</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Rate</span>
+                        <span class="metric-value positive">77.6%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 77.6%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Churn Risk</span>
+                        <span class="metric-value warning">10.2%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 10.2%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Satisfaction</span>
+                        <span class="metric-value">4.01/5.0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg Sentiment</span>
+                        <span class="metric-value">0.006</span>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+
+        <!-- Customer Journey Analysis -->
+        <div class="section">
+            <h2>🛤️ Customer Journey</h2>
+            <div class="grid">
+        
+                <div class="card">
+                    <h3>🎯 Acquisition</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥0.00</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">0.0%</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>⚡ Activation</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥0.00</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">0.0%</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>💬 Engagement</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">820</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">54.7%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 54.7%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥125,700.59</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">37.8%</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>💰 Conversion</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">633</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">42.2%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 42.2%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥2,037,318.76</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">74.3%</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>🔄 Retention</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">47</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">3.1%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 3.1%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥5,931.97</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">19.3%</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>⚠️ Churn Risk</h3>
+                    <div class="metric">
+                        <span class="metric-label">Customer Count</span>
+                        <span class="metric-value">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Percentage</span>
+                        <span class="metric-value">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Avg AUM</span>
+                        <span class="metric-value">¥0.00</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Conversion Prob</span>
+                        <span class="metric-value positive">0.0%</span>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+
+        <!-- Risk Analysis -->
+        <div class="section">
+            <h2>⚠️ Risk Analysis</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Overall Risk</h3>
+        
+                    <div class="metric">
+                        <span class="metric-label">Total AUM</span>
+                        <span class="metric-value">¥1,392,976,063.35</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">AUM at Risk</span>
+                        <span class="metric-value negative">¥0.00</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Risk Percentage</span>
+                        <span class="metric-value warning">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Churn Risk</span>
+                        <span class="metric-value warning">0 customers</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Low Satisfaction</span>
+                        <span class="metric-value warning">0 customers</span>
+                    </div>
+                </div>
+        
+                <div class="card">
+                    <h3>1K Group Risk</h3>
+                    <div class="metric">
+                        <span class="metric-label">Total Customers</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Risk</span>
+                        <span class="metric-value warning">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Risk Rate</span>
+                        <span class="metric-value warning">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">AUM at Risk</span>
+                        <span class="metric-value negative">¥0.00</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>5W Group Risk</h3>
+                    <div class="metric">
+                        <span class="metric-label">Total Customers</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Risk</span>
+                        <span class="metric-value warning">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Risk Rate</span>
+                        <span class="metric-value warning">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">AUM at Risk</span>
+                        <span class="metric-value negative">¥0.00</span>
+                    </div>
+                </div>
+            
+                <div class="card">
+                    <h3>20W Group Risk</h3>
+                    <div class="metric">
+                        <span class="metric-label">Total Customers</span>
+                        <span class="metric-value">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Risk</span>
+                        <span class="metric-value warning">0</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Risk Rate</span>
+                        <span class="metric-value warning">0.0%</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0.0%; background: #e74c3c;"></div>
+                        </div>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">AUM at Risk</span>
+                        <span class="metric-value negative">¥0.00</span>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+
+        <!-- Opportunities -->
+        <div class="section">
+            <h2>🚀 Growth Opportunities</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>High-Value Opportunities</h3>
+        
+                    <div class="metric">
+                        <span class="metric-label">High Potential Customers</span>
+                        <span class="metric-value positive">500</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">High Potential AUM</span>
+                        <span class="metric-value positive">¥1,254,881,766.77</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Satisfied Customers</span>
+                        <span class="metric-value positive">728</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Engaged Customers</span>
+                        <span class="metric-value positive">1,320</span>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3>Cross-sell Opportunities</h3>
+        
+                    <div class="metric">
+                        <span class="metric-label">5W → 20W Upgrade</span>
+                        <span class="metric-value positive">107 customers</span>
+                    </div>
+            
+                    <div class="metric">
+                        <span class="metric-label">1K → 5W Upgrade</span>
+                        <span class="metric-value positive">0 customers</span>
+                    </div>
+            
+                </div>
+            </div>
+        </div>
+
+        <!-- Business Insights -->
+        <div class="section">
+            <h2>💡 Key Business Insights</h2>
+            <div class="card">
+        <div class="insight-item">20W组客户转化潜力大，建议重点投入</div><div class="insight-item">发现107个客户升级机会，可增加AUM</div>
+            </div>
+        </div>
+
+        <!-- Strategic Recommendations -->
+        <div class="section">
+            <h2>🎯 Strategic Recommendations</h2>
+            <div class="card">
+        <div class="insight-item">Focus on 500 high-conversion customers</div><div class="insight-item">Upgrade 107 5W customers to 20W</div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin: 40px 0; color: #7f8c8d;">
+            <p>📊 Generated by WeCom T+30 Analysis System</p>
+            <p>🤖 Powered by AI-driven Customer Intelligence</p>
+        </div>
+    </div>
+
+    <script>
+        // Simple animations
+        window.addEventListener('load', function() {
+            const progressBars = document.querySelectorAll('.progress-fill');
+            progressBars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
+        

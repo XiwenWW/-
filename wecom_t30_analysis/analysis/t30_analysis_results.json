@@ -1,0 +1,193 @@
+{
+  "cohort_analysis": {
+    "Mature (91-180 days)": {
+      "total_customers": 382,
+      "avg_aum": 892287.88,
+      "predicted_conversion_rate": 0.497,
+      "predicted_churn_rate": 0.203,
+      "actual_conversion_rate": 0.338,
+      "actual_churn_rate": 0.188,
+      "avg_interactions": 17.4,
+      "avg_satisfaction": 3.96,
+      "avg_sentiment": 0.012
+    },
+    "Veteran (180+ days)": {
+      "total_customers": 849,
+      "avg_aum": 940578.78,
+      "predicted_conversion_rate": 0.543,
+      "predicted_churn_rate": 0.2,
+      "actual_conversion_rate": 0.385,
+      "actual_churn_rate": 0.207,
+      "avg_interactions": 17.7,
+      "avg_satisfaction": 4.01,
+      "avg_sentiment": 0.009
+    },
+    "Growing (31-90 days)": {
+      "total_customers": 267,
+      "avg_aum": 949434.69,
+      "predicted_conversion_rate": 0.514,
+      "predicted_churn_rate": 0.21,
+      "actual_conversion_rate": 0.404,
+      "actual_churn_rate": 0.154,
+      "avg_interactions": 17.9,
+      "avg_satisfaction": 3.98,
+      "avg_sentiment": 0.013
+    },
+    "New (0-30 days)": {
+      "total_customers": 2,
+      "avg_aum": 35822.96,
+      "predicted_conversion_rate": 0.402,
+      "predicted_churn_rate": 0.28,
+      "actual_conversion_rate": 0.0,
+      "actual_churn_rate": 0.0,
+      "avg_interactions": 14.5,
+      "avg_satisfaction": 4.07,
+      "avg_sentiment": 0.08
+    }
+  },
+  "aum_segment_analysis": {
+    "1K": {
+      "customer_count": 500,
+      "total_aum": 2776949.97,
+      "avg_aum": 5553.9,
+      "median_aum": 5579.42,
+      "predicted_conversion_rate": 0.235,
+      "predicted_churn_rate": 0.303,
+      "avg_interactions": 10.0,
+      "avg_session_duration": 7.9,
+      "avg_sentiment": -0.026,
+      "avg_satisfaction": 3.98,
+      "customer_state_distribution": {
+        "concerned": 178,
+        "interested": 219,
+        "neutral": 103
+      },
+      "risk_tolerance_distribution": {
+        "conservative": 500
+      }
+    },
+    "5W": {
+      "customer_count": 500,
+      "total_aum": 135317346.61,
+      "avg_aum": 270634.69,
+      "median_aum": 273666.51,
+      "predicted_conversion_rate": 0.567,
+      "predicted_churn_rate": 0.202,
+      "avg_interactions": 15.8,
+      "avg_session_duration": 14.9,
+      "avg_sentiment": 0.052,
+      "avg_satisfaction": 3.99,
+      "customer_state_distribution": {
+        "interested": 489,
+        "neutral": 11
+      },
+      "risk_tolerance_distribution": {
+        "moderate": 500
+      }
+    },
+    "20W": {
+      "customer_count": 500,
+      "total_aum": 1254881766.77,
+      "avg_aum": 2509763.53,
+      "median_aum": 2515844.52,
+      "predicted_conversion_rate": 0.776,
+      "predicted_churn_rate": 0.102,
+      "avg_interactions": 27.1,
+      "avg_session_duration": 25.0,
+      "avg_sentiment": 0.006,
+      "avg_satisfaction": 4.01,
+      "customer_state_distribution": {
+        "interested": 393,
+        "neutral": 107
+      },
+      "risk_tolerance_distribution": {
+        "aggressive": 500
+      }
+    }
+  },
+  "customer_journey_analysis": {
+    "acquisition": {
+      "customer_count": 0
+    },
+    "activation": {
+      "customer_count": 0
+    },
+    "engagement": {
+      "customer_count": 820,
+      "percentage": 54.7,
+      "avg_aum": 125700.59,
+      "avg_conversion_probability": 0.378,
+      "avg_churn_probability": 0.258
+    },
+    "conversion": {
+      "customer_count": 633,
+      "percentage": 42.2,
+      "avg_aum": 2037318.76,
+      "avg_conversion_probability": 0.743,
+      "avg_churn_probability": 0.123
+    },
+    "retention": {
+      "customer_count": 47,
+      "percentage": 3.1,
+      "avg_aum": 5931.97,
+      "avg_conversion_probability": 0.193,
+      "avg_churn_probability": 0.304
+    },
+    "churn_risk": {
+      "customer_count": 0
+    }
+  },
+  "risk_analysis": {
+    "high_churn_risk_customers": 0,
+    "low_conversion_customers": 137,
+    "negative_sentiment_customers": 0,
+    "low_satisfaction_customers": 0,
+    "total_aum": 1392976063.35,
+    "aum_at_risk": 0,
+    "aum_risk_percentage": 0.0,
+    "aum_group_risk_analysis": {
+      "1K": {
+        "total_customers": 500,
+        "high_risk_customers": 0,
+        "risk_rate": 0.0,
+        "aum_at_risk": 0
+      },
+      "5W": {
+        "total_customers": 500,
+        "high_risk_customers": 0,
+        "risk_rate": 0.0,
+        "aum_at_risk": 0
+      },
+      "20W": {
+        "total_customers": 500,
+        "high_risk_customers": 0,
+        "risk_rate": 0.0,
+        "aum_at_risk": 0
+      }
+    }
+  },
+  "opportunity_analysis": {
+    "high_conversion_potential_customers": 500,
+    "satisfied_customers": 728,
+    "engaged_customers": 1320,
+    "positive_sentiment_customers": 0,
+    "high_potential_aum": 1254881766.77,
+    "cross_sell_opportunities": {
+      "5W_to_20W": 107,
+      "1K_to_5W": 0
+    },
+    "strategic_recommendations": [
+      "Focus on 500 high-conversion customers",
+      "Upgrade 107 5W customers to 20W"
+    ]
+  },
+  "business_insights": [
+    "20W组客户转化潜力大，建议重点投入",
+    "发现107个客户升级机会，可增加AUM"
+  ],
+  "metadata": {
+    "analysis_date": "2025-08-25T09:21:35.213660",
+    "total_customers_analyzed": 1500,
+    "analysis_version": "1.0"
+  }
+}

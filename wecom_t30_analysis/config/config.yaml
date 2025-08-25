@@ -1,0 +1,69 @@
+# WeCom T+30 Analysis Configuration
+
+# Data Generation Settings
+data_generation:
+  customers_per_group: 500
+  output_format: ["csv", "json"]
+  random_seed: 42
+
+# AUM Group Definitions
+aum_groups:
+  "1K":
+    min_aum: 1000
+    max_aum: 10000
+    avg_aum: 5000
+    base_conversion_rate: 0.15
+    base_churn_rate: 0.30
+  "5W":
+    min_aum: 50000
+    max_aum: 500000
+    avg_aum: 150000
+    base_conversion_rate: 0.35
+    base_churn_rate: 0.20
+  "20W":
+    min_aum: 200000
+    max_aum: 5000000
+    avg_aum: 800000
+    base_conversion_rate: 0.65
+    base_churn_rate: 0.10
+
+# NLP Analysis Settings
+nlp:
+  sentiment_threshold:
+    positive: 0.2
+    negative: -0.2
+  intent_patterns:
+    enabled: true
+    language: "chinese"
+
+# Prediction Models
+models:
+  conversion:
+    threshold: 0.5
+    features: ["aum", "interactions", "sentiment", "satisfaction"]
+  churn:
+    threshold: 0.4
+    features: ["satisfaction", "sentiment", "engagement", "tenure"]
+
+# Dashboard Settings
+dashboard:
+  theme: "modern"
+  auto_refresh: false
+  charts:
+    - "aum_distribution"
+    - "conversion_trends"
+    - "risk_indicators"
+    - "sentiment_analysis"
+
+# Output Settings
+output:
+  analysis_results: "analysis/t30_analysis_results.json"
+  dashboard: "visualization/dashboard.html"
+  reports: "reports/"
+  
+# Alert Thresholds
+alerts:
+  high_churn_risk: 0.5
+  low_satisfaction: 3.0
+  negative_sentiment: -0.3
+  high_value_aum: 100000
